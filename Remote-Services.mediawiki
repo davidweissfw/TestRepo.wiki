@@ -1,3 +1,2 @@
-[Description](Remote Services/Description)
-[[Description|Remote Services/Description]]
-[[/Description]]
+[Description](wiki/Description)
+[[Description|Description]]
