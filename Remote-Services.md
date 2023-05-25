@@ -1,7 +1,7 @@
 # Description
 Description
 
-# Access Remote Services
+# Access Service Remotely
 After setting up the service we first can use the ConnectionUtil to connect our application.
 
 `ConnectionUtil.connect(args, "<ApplicationName>");`
